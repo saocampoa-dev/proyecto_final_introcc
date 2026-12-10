@@ -36,7 +36,7 @@ En el nivel 3 hace [34] podas y evita [0] pasos y [34] tropiezos de la generaci�
 
 ## 4. La tabla
 
-Corriendo las tres generaciones en los cuatro niveles. Puede tardar hasta un minuto...
+```text
 nivel  generacion                   soluciones    pasos  tropiezos   deduce   poda
 1      Generación 1 · a ciegas               1     1092        728        0      0
 1      Generación 2 · con hilo               1       16         32        0      0
@@ -50,4 +50,4 @@ nivel  generacion                   soluciones    pasos  tropiezos   deduce   po
 4      Generación 1 · a ciegas               1   797160     531440        0      0
 4      Generación 2 · con hilo               1      107        214        0      0
 4      Generación 3 · calculador             1       53          2        0    104
-Guardada en equipo/tabla.txt (4 segundos).
+```
