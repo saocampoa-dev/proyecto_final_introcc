@@ -1,13 +1,14 @@
-nivel  generacion                   soluciones    pasos  tropiezos   deduce   poda
-1      Generación 1 · a ciegas               1     1092        728        0      0
-1      Generación 2 · con hilo               1       16         32        0      0
-1      Generación 3 · calculador             1        8          0        0     16
-2      Generación 1 · a ciegas               1     9840       6560        0      0
-2      Generación 2 · con hilo               1       30         60        0      0
-2      Generación 3 · calculador             1       15          0        0     30
-3      Generación 1 · a ciegas               1   265719     177146        0      0
-3      Generación 2 · con hilo               1       67        134        0      0
-3      Generación 3 · calculador             1       45          1        0     89
-4      Generación 1 · a ciegas               1   797160     531440        0      0
-4      Generación 2 · con hilo               1      107        214        0      0
-4      Generación 3 · calculador             1       53          2        0    104
+nivel  generacion                   soluciones    pasos  tropiezos   deduce   poda
+1      Generación 1 · a ciegas               1     1092        728        0      0
+1      Generación 2 · con hilo               1       16         32        0      0
+1      Generación 3 · calculador             1        8          0        0     16
+2      Generación 1 · a ciegas               1     9840       6560        0      0
+2      Generación 2 · con hilo               1       30         60        0      0
+2      Generación 3 · calculador             1       15          0        0     30
+3      Generación 1 · a ciegas               1   265719     177146        0      0
+3      Generación 2 · con hilo               1       67        134        0      0
+3      Generación 3 · calculador             1       45          1        0     89
+4      Generación 1 · a ciegas               1   797160     531440        0      0
+4      Generación 2 · con hilo               1      107        214        0      0
+4      Generación 3 · calculador             1       53          2        0    104
+
