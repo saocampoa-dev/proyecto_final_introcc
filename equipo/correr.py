@@ -33,14 +33,15 @@ if orden == "guion":
     sys.exit(0)
 
 if orden == "tabla":
-    print("%-6s %-28s %10s %8s %10s %8s %6s" % ("nivel", "generacion", "soluciones", "pasos", "tropiezos", "deduce", "poda"))
+    lineas = ["%-6s %-28s %10s %8s %10s %8s %6s" % ("nivel", "generacion", "soluciones", "pasos", "tropiezos", "deduce", "poda")]
     for nivel in mundo.casos():
         caso = mundo.cargar(nivel)
         for (g, nombre, _, _) in GENERACIONES:
             bit = Bitacora(nombre, grabar=False)
             s = g.resolver(mundo, caso, bit)
             c = bit.cuenta
-            print("%-6s %-28s %10d %8d %10d %8d %6d" % (nivel, nombre, s, c["avanzar"], c["rechazar"], c["deducir"], c["podar"]))
+            lineas.append("%-6s %-28s %10d %8d %10d %8d %6d" % (nivel, nombre, s, c["avanzar"], c["rechazar"], c["deducir"], c["podar"]))
+    sys.stdout.buffer.write(("\n".join(lineas) + "\n").encode("utf-8"))
     sys.exit(0)
 
 ambiente = "cueva" if orden == "cueva" else "sala"
