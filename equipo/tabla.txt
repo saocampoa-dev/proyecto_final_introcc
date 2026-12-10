@@ -11,4 +11,3 @@ nivel  generacion                   soluciones    pasos  tropiezos   deduce   po
 4      Generación 1 · a ciegas               1   797160     531440        0      0
 4      Generación 2 · con hilo               1      107        214        0      0
 4      Generación 3 · calculador             1       53          2        0    104
-
