@@ -24,8 +24,18 @@ def regla_1(mundo, caso, estado, decision):
             return True
     return False
 
+# Regla 2. Si al sumar los k puentes de la decisión a los puentes que ya tiene alguna de las dos islas del par se 
+#          supera el número que pide esa isla, entonces esa decisión no lleva a ninguna solución.
 
-REGLAS = [regla_1]          # las reglas que usa el agente; para apagar una, quitenla de esta lista
+def regla_2(mundo, caso, estado, decision):
+    """Regla 2: una isla supera la cantidad de puentes que pide."""
+    par, k = decision
+    for isla in mundo.islas_de(caso, par):
+        if mundo.puentes_de(caso, estado, isla) + k > mundo.pide(caso, isla):
+            return True
+    return False
+
+REGLAS = [regla_1, regla_2]          # las reglas que usa el agente; para apagar una, quitenla de esta lista
 
 
 def descartada(mundo, caso, estado, decision):
